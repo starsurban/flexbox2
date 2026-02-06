@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.uno {
+    background-color: hwb(0 7% 16%);
+    text-align: center;
+    height: 20vh;
+}
+
+.dos {
+    background-color: rgb(7, 61, 238);
+    
+    text-align: center;
+    height: 20vh;
+}
+
+.tres {
+    background-color: rgb(13, 129, 224);
+    text-align: center;
+    height: 20vh;
+}
+
+.cuatro {
+    background-color: rgb(102, 30, 30);
+    text-align: center;
+    height: 20vh;
+}
+
+.cinco {
+    background-color: rgb(80, 38, 80);
+    text-align: center;
+    height: 20vh;
+}
+
+.seis {
+    background-color: rgb(83, 85, 212);
+    text-align: center;
+    height: 20vh;
+}
+
+.siete {
+    background-color: rgb(31, 207, 198);
+    text-align: center;
+    height: 20vh;
+}
+
+.ocho {
+    background-color: rgb(9, 107, 110);
+    text-align: center;
+    height: 20vh;
+}
+
+.nueve {
+    background-color: rgb(209, 100, 109);
+    text-align: center;
+    height: 20vh;
+}
+
+.diez {
+    background-color: rgb(187, 19, 187);
+    text-align: center;
+    height: 20vh;
+}
